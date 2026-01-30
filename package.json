@@ -1,0 +1,27 @@
+{
+  "name": "datacrazy-backend",
+  "version": "1.0.0",
+  "description": "Backend com Prisma e cache inteligente para o desafio Datacrazy",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init",
+    "prisma:studio": "prisma studio"
+  },
+  "keywords": ["prisma", "cache", "dao", "typescript", "datacrazy"],
+  "author": "Patrick Brandão",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "prisma": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
